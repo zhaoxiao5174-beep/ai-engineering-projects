@@ -1,0 +1,38 @@
+# 这个仓库是"展示型"——原则上只放 README + 截图。
+# 下面这些挡掉可能不小心混进来的敏感物 / 垃圾文件,防止误提交源码或密钥。
+
+# 凭证 / 环境变量(绝对不能进公开仓)
+.env
+.env.*
+*.key
+*.pem
+*.htpasswd
+*credentials*
+*secret*
+
+# 真实代码与依赖(本仓库不公开源码)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+
+# 真实数据 / 图纸 / 文档(展示用合成示例,不放真实工程文件)
+*.dxf
+*.dwg
+*.docx
+*.xlsx
+*.pdf
+# 注意:截图放 screenshots/ 目录,在该目录单独放行(见 screenshots/.gitkeep)
+
+# 系统 / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Claude / 本地工作区
+.claude/
+workspace/
